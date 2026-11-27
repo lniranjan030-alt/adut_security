@@ -1,0 +1,6 @@
+{
+  "name": "SecAudit AI - Automated Code Review & Security Audit",
+  "description": "Clean, simple static code analysis and security auditing tool. Evaluates code against OWASP Top 10, CWE benchmarks, and performance anti-patterns with actionable remediation diffs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
